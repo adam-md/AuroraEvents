@@ -254,16 +254,6 @@ Au démarrage, `DataInitializer` crée un utilisateur admin si absent :
 
 ---
 
-## 7. Conclusion
-
-Aurora Events démontre une architecture moderne full-stack avec :
-
-- **Séparation claire** entre frontend et backend
-- **Sécurité robuste** via JWT et Spring Security
-- **Design responsive** avec thème sombre professionnel
-- **API RESTful** complète et documentée
-- **Gestion des rôles** (USER/ADMIN)
-
 ### Améliorations Futures
 
 1. Migration vers PostgreSQL pour la production
